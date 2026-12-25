@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hey all, I'm JeffreyG99602 💡
 
-<!--
-**JeffreyG99602/JeffreyG99602** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine learning engineer · native Japanese, fluent Latvian
 
-Here are some ideas to get you started:
+I'm a machine learning engineer. Building one commit at a time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Off the clock
+
+- ⚡ My first program was a calculator in BASIC.
+
+## Currently
+
+- 🧪 Exploring CLI design
+- 🔨 Building a game prototype
